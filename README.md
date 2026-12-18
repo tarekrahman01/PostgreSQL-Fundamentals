@@ -45,7 +45,7 @@ You are asked to design a database for a GTA 6 mission tracking system. The syst
 ---
 
 ## ERD Design
-
+* ERD Design URL -- https://drawsql.app/draw?t=346223d8-ef69-4070-87b8-1583bc5f69ed&view=1
 ### Required Tables
 
 Your ERD must include the following tables:
