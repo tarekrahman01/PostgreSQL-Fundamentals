@@ -24,3 +24,21 @@ select * from books limit 5 offset 5 * 2 -- 3-1 = 2
 select category from books group by category
 
 select category, sum(price * stock) as "Total" from books group by category
+
+-- Having
+select category, sum(price * stock) as "Total" from books group by category having sum(price * stock) is not null
+select category, sum(price * stock) as "Total" from books group by category having sum(price * stock) > 10000
+
+-- Update
+update books 
+set isbn=1007 where  id=7
+
+update books
+set isbn = 
+case
+   when id=12 then 1012
+   when id=16 then 1016
+end
+where id in (12,16)
+
+-- Delete
